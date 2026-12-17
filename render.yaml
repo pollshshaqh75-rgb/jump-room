@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: jump-room
+    runtime: node
+    buildCommand: npm ci
+    startCommand: npm start
+    envVars:
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: NODE_VERSION
+        value: 24
